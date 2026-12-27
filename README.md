@@ -11,8 +11,8 @@ RSP1A. There is no installer: extract the folder, plug in the receiver and press
 
 **[Download version 1.0 for 64-bit Windows 10 or 11](https://github.com/Rikkicmd/Radio_Decoder_UK/raw/main/download/RspDigitalDecoder-1.0.zip)**
 
-> **Status:** version 1.0 has been tested with recorded and generated signals and a simulated RSP1A. It has not yet been
-> confirmed on a real receiver.
+> **Status:** version 1.0 has decoded DMR from a handheld radio on a real RSP1A. The other modes have been tested with
+> recorded or generated signals and a simulated receiver, but not yet confirmed off air.
 
 ## Getting started
 
