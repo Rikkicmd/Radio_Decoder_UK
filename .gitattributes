@@ -1,0 +1,4 @@
+*.zip binary
+*.png binary
+*.ico binary
+data/channels.csv -text

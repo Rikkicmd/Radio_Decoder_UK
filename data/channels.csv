@@ -1,0 +1,18 @@
+# name,frequency MHz,mode (auto dmr dstar ysf nxdn48 nxdn96 dpmr p25 m17 aprs pocsag fm)
+APRS (2 m),144.80000,aprs
+2 m calling (FM),145.50000,fm
+ISS downlink,145.80000,fm
+2 m DV calling,144.61250,auto
+UK DMR/DV calling (DH3),438.61250,auto
+DMR simplex DH1,438.58750,dmr
+DMR simplex DH2,438.60000,dmr
+DMR simplex DH4,438.62500,dmr
+DMR simplex DH5,438.63750,dmr
+DMR simplex DH6,438.65000,dmr
+DMR simplex DH7,438.66250,dmr
+DMR simplex DH8,438.67500,dmr
+70 cm DV calling (IARU),433.45000,auto
+Hotspots,434.00000,auto
+Hotspots,438.80000,auto
+DAPNET pagers,439.98750,pocsag
+APRS (70 cm),433.80000,aprs
